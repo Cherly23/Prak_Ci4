@@ -10,8 +10,9 @@
 </p>
 
 <p>
-    Aplikasi ini dikembangkan menggunakan
-    framework CodeIgniter 4.
+    Nama  : Cherly Ma'rifatul Ulwiyah </br>
+    NIM   : 202457201017 <br>
+    Prodi : Sistem Informasi
 </p>
 
 <?= $this->endSection() ?>
